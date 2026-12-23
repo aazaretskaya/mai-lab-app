@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Интерактивный визуальный прототип мобильного приложения МАИ.Лаб"
+    />
+    <title>МАИ.Лаб — интерактивный прототип</title>
+    <meta name="theme-color" content="#0271FF" />
+    <link rel="icon" type="image/png" href="assets/app-icon-192.png" />
+    <link rel="apple-touch-icon" href="assets/app-icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css?v=17" />
+  </head>
+  <body>
+    <main class="prototype-layout">
+      <section class="prototype-intro" aria-label="Описание прототипа">
+        <div class="brand-lockup brand-lockup--large">
+          <img class="app-icon" src="assets/app-icon-192.png" width="58" height="58" alt="Иконка МАИ.Лаб" />
+          <span>МАИ.Лаб</span>
+        </div>
+        <p class="prototype-kicker">Интерактивный прототип</p>
+        <h1>Сдача лабораторных без хаоса и бумажных очередей</h1>
+        <p>
+          Пройдите сценарий студента или преподавателя. Все данные демонстрационные и
+          сохраняются только до обновления страницы.
+        </p>
+        <div class="prototype-note">
+          <strong>Демо-вход</strong>
+          <span><code>student@mai.education</code> — студент</span>
+          <span><code>teacher@mai.education</code> — преподаватель</span>
+          <span>Пароль может быть любым.</span>
+        </div>
+      </section>
+
+      <section class="device" aria-label="Мобильное приложение МАИ.Лаб">
+        <div class="device-speaker" aria-hidden="true"></div>
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="status-icons">
+            <svg viewBox="0 0 24 24"><path d="M3 18h2v-3H3v3Zm4 0h2v-6H7v6Zm4 0h2V9h-2v9Zm4 0h2V6h-2v12Z" /></svg>
+            <svg viewBox="0 0 24 24"><path d="M4 10c4.8-4 11.2-4 16 0M7 13c3-2.4 7-2.4 10 0m-7 3c1.2-.9 2.8-.9 4 0" /></svg>
+            <svg viewBox="0 0 28 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M25 9v6"/><rect class="battery-fill" x="3.5" y="7.5" width="16" height="9" rx="1.5"/></svg>
+          </span>
+        </div>
+        <div id="app" class="app-root" aria-live="polite"></div>
+        <div id="modal-root"></div>
+        <div id="notification-root" class="notification-root" aria-live="polite"></div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </section>
+
+      <aside class="prototype-controls" aria-label="Управление демонстрацией">
+        <span class="prototype-kicker">Демо-режим</span>
+        <h2>Быстрый переход</h2>
+        <p>Эти кнопки находятся только за пределами приложения и нужны для презентации.</p>
+        <button class="demo-button" type="button" data-demo-role="student">
+          <span class="demo-avatar">ИИ</span>
+          <span class="demo-button__copy"><strong>Студент</strong><small>Главная и прогресс</small></span>
+        </button>
+        <button class="demo-button" type="button" data-demo-role="teacher">
+          <span class="demo-avatar">АЮ</span>
+          <span class="demo-button__copy"><strong>Преподаватель</strong><small>Очереди и ведомость</small></span>
+        </button>
+        <button class="demo-button" type="button" data-demo-notification>
+          <img class="demo-app-icon" src="assets/app-icon-192.png" width="40" height="40" alt="" />
+          <span class="demo-button__copy"><strong>Показать уведомление</strong><small>Открыта запись</small></span>
+        </button>
+        <button class="demo-button demo-button--quiet" type="button" data-demo-role="login">
+          <span class="demo-icon">↩</span>
+          <span class="demo-button__copy"><strong>Экран входа</strong><small>Начать сначала</small></span>
+        </button>
+      </aside>
+    </main>
+
+    <script src="app.js?v=17"></script>
+  </body>
+</html>
